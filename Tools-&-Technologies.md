@@ -1,0 +1,2 @@
+* [YAGO (database)](https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/yago/downloads/): Open source knowledge base containing entities and facts from wikipedia
+* [DBpedia](http://wiki.dbpedia.org/downloads-2016-10) data source for structured information retrieved from wikipedia
