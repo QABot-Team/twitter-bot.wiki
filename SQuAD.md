@@ -1,6 +1,6 @@
 ## The Stanford Question Answering Dataset
 
-The SQuAD is a dataset containing questions and answer pairs. The answers are parts of a given context which is extracted from wikipedia.
+The [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) is a dataset containing questions and answer pairs. The answers are parts of a given context which is extracted from wikipedia.
 
 ### Structure of the dataset
 
